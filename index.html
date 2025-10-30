@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <title>Add Feedback</title>
+</head>
+<body>
+<header>
+        <div class="logo">
+            <img src="images/mm.PNG"
+            style="height: 50px;"alt="Logo">
+        
+        </div>
+        <div class="login-container">
+                    
+                <a href="log2.html">
+                    <button type="button">Login</button>   </a>
+              <button type="index.html">Buy ticket</button>
+            </form>
+
+        <nav>
+            
+            <ul>
+                <li><a href="movies.html">Home</a></li>
+                <li><a href="mlist.html">Movies</a></li>
+                <li><a href="location.html">Locations</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+            
+        </nav>
+    </header>
+    <h1>Add New Feedback</h1>
+    <form action="SaveServlet" method="post">
+        <table>
+            <tr>
+                <td>Customer Name:</td>
+                <td><input type="text" name="cname" required /></td>
+            </tr>
+            <tr>
+                <td>Movie Name:</td>
+                <td>
+                    <select name="mname" required>
+                        <option value="">Select Movie Name:</option>
+                        <option value="The Black Phone">The Black Phone</option>
+                        <option value="Deadpool & Wolverine">Deadpool & Wolverine</option>
+                        <option value="The Garfield Movie">The Garfield Movie</option>
+                        <option value="Venom: The Last Dance">Venom: The Last Dance</option>
+                        <option value="Despicable Me 4">Despicable Me 4</option>
+                        <option value="IF">IF</option>
+                    </select>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>Feedback Date:</td>
+                <td><input type="date" name="mdate" required /></td>
+            </tr>
+            <tr>
+                <td>Feedback Comment:</td>
+                <td><textarea name="feedback" rows="4" cols="50" required></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: center;">
+                    <input type="submit" value="Save Feedback" />
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <br />
+    <!-- Changed the link into a button -->
+    <div class="view-feedback-button">
+        <a href="ViewServlet">View Feedbacks</a>
+    </div>
+     <footer>
+        <p>&copy; 2024 Movie Mate. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+/* General Styles */
+body {
+    
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+  
+}
+
+header {
+    background-color: #071946;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+header .logo {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1em;
+}
+
+header nav ul li a:hover {
+    text-decoration: underline;
+}
+
+
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 20px;
+}
+.login-container button {
+    float: right ;
+    padding: 5px 15px;
+   
+    margin-right: 10px;
+    background-color: #860d0d;
+    color: white;
+    font-size: 17px;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+
+  }
+  
+ .login-container button:hover {
+    background-color: rgb(5, 4, 58);
+  }
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    width: 450px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.85); /* Slight transparency for the form background */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    font-size: 50px; /* Adjusted font size */
+    font-family: 'Georgia', serif; /* Change font style */
+    font-style: italic; /* Make font italic */
+    margin-bottom: 20px;
+    color: #008080; /* Rich color for the headline */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Slight shadow for a more polished look */
+}
+
+/* Input Fields */
+input[type="text"], input[type="date"], textarea {
+    width: 85%; /* Width adjustment */
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 2px solid #ccc;
+    font-size: 16px;
+    box-sizing: border-box; /* Ensure proper padding and width */
+}
+
+/* Submit Button */
+input[type="submit"] {
+    width: 50%;
+    background-color: #008080;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color:#a198b0;
+}
+
+/* View Feedback Button */
+.view-feedback-button {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.view-feedback-button a {
+    text-decoration: none;
+    background-color: #008080; /* Consistent button color */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.view-feedback-button a:hover {
+    background-color: #a198b0; /* Hover color */
+}
